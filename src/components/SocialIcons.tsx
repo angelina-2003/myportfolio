@@ -1,9 +1,4 @@
-import {
-  FaGithub,
-  FaInstagram,
-  FaLinkedinIn,
-  FaXTwitter,
-} from "react-icons/fa6";
+import { FaGithub } from "react-icons/fa6";
 import "./styles/SocialIcons.css";
 import { TbNotes } from "react-icons/tb";
 import { useEffect } from "react";
@@ -60,23 +55,8 @@ const SocialIcons = () => {
     <div className="icons-section">
       <div className="social-icons" data-cursor="icons" id="social">
         <span>
-          <a href="https://github.com/Sufyankhan02" target="_blank">
+          <a href="https://github.com/angelina-2003" target="_blank" rel="noopener noreferrer">
             <FaGithub />
-          </a>
-        </span>
-        <span>
-          <a href="https://linkedin.com/in/sufyankhan04" target="_blank">
-            <FaLinkedinIn />
-          </a>
-        </span>
-        <span>
-          <a href="https://x.com/sufyan1044916" target="_blank">
-            <FaXTwitter />
-          </a>
-        </span>
-        <span>
-          <a href="https://www.instagram.com/mr_professer_01/" target="_blank">
-            <FaInstagram />
           </a>
         </span>
       </div>

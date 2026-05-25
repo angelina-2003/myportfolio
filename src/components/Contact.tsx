@@ -1,4 +1,4 @@
-import { MdArrowOutward, MdCopyright, MdPayment } from "react-icons/md";
+import { MdArrowOutward, MdCopyright } from "react-icons/md";
 import "./styles/Contact.css";
 
 const Contact = () => {
@@ -10,60 +10,30 @@ const Contact = () => {
           <div className="contact-box">
             <h4>Email</h4>
             <p>
-              <a href="mailto:developersufyankhan@gmail.com" data-cursor="disable">
-                developersufyankhan@gmail.com
+              <a href="mailto:angelina18765@gmail.com" data-cursor="disable">
+                angelina18765@gmail.com
               </a>
             </p>
             <h4>Education</h4>
-            <p>B.E Computer Science and Engineering</p>
-            <h4>Support</h4>
-            <a
-              href="https://buy.stripe.com/test_fyc5kX0T"
-              target="_blank"
-              data-cursor="disable"
-              className="contact-payment"
-            >
-              Support My Work <MdPayment />
-            </a>
+            <p>Bachelor of Advanced Computing — University of Sydney</p>
+            <h4>Location</h4>
+            <p>Sydney, NSW</p>
           </div>
           <div className="contact-box">
             <h4>Social</h4>
             <a
-              href="https://github.com/Sufyankhan02"
+              href="https://github.com/angelina-2003"
               target="_blank"
+              rel="noopener noreferrer"
               data-cursor="disable"
               className="contact-social"
             >
-              Github <MdArrowOutward />
-            </a>
-            <a
-              href="https://linkedin.com/in/sufyankhan04"
-              target="_blank"
-              data-cursor="disable"
-              className="contact-social"
-            >
-              Linkedin <MdArrowOutward />
-            </a>
-            <a
-              href="https://x.com/sufyan1044916"
-              target="_blank"
-              data-cursor="disable"
-              className="contact-social"
-            >
-              Twitter <MdArrowOutward />
-            </a>
-            <a
-              href="https://www.instagram.com/mr_professer_01/"
-              target="_blank"
-              data-cursor="disable"
-              className="contact-social"
-            >
-              Instagram <MdArrowOutward />
+              GitHub <MdArrowOutward />
             </a>
           </div>
           <div className="contact-box">
             <h2>
-              Designed and Developed <br /> by <span>Sufyan Khan</span>
+              Designed and Developed <br /> by <span>Angelina</span>
             </h2>
             <h5>
               <MdCopyright /> 2026

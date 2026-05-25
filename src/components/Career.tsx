@@ -5,8 +5,8 @@ const Career = () => {
     <div className="career-section section-container">
       <div className="career-container">
         <h2>
-          My career <span>&</span>
-          <br /> experience
+          Education <span>&</span>
+          <br /> background
         </h2>
         <div className="career-info">
           <div className="career-timeline">
@@ -15,43 +15,32 @@ const Career = () => {
           <div className="career-info-box">
             <div className="career-info-in">
               <div className="career-role">
-                <h4>Frontend Developer</h4>
-                <h5>Ikshan</h5>
+                <h4>Bachelor of Advanced Computing</h4>
+                <h5>University of Sydney — Major: Software Development</h5>
               </div>
-              <h3>2021</h3>
+              <h3>2023–2027</h3>
             </div>
             <p>
-              Built 6+ complete applications using React.js. Integrated backend
-              authentication using Node.js & MongoDB. Created responsive UI/UX
-              and designed wireframes using Figma.
+              Relevant coursework: Data Structures &amp; Algorithms, Algorithm
+              Design, Systems Programming, Databases, Object-Oriented
+              Programming, Software Construction &amp; Agile Development,
+              Computer Networks &amp; Operating Systems, Web &amp; App
+              Development, Introduction to Artificial Intelligence.
             </p>
           </div>
           <div className="career-info-box">
             <div className="career-info-in">
               <div className="career-role">
-                <h4>Full Stack Developer</h4>
-                <h5>Monocept (Max Life Insurance)</h5>
-              </div>
-              <h3>2023</h3>
-            </div>
-            <p>
-              Led two development teams on Mpro, a large-scale insurance
-              operations platform. Developed multiple modules using React.js &
-              migrated critical functionalities to Node.js microservices.
-            </p>
-          </div>
-          <div className="career-info-box">
-            <div className="career-info-in">
-              <div className="career-role">
-                <h4>Senior Full Stack Developer</h4>
-                <h5>Logic Loop</h5>
+                <h4>Currently Studying</h4>
+                <h5>Self-directed technical prep</h5>
               </div>
               <h3>NOW</h3>
             </div>
             <p>
-              Building Solid, a proprietary low-code platform using Angular,
-              Next.js & NestJS. Delivering production-ready CMS-based projects
-              including e-commerce, CRM, and import-export automation systems.
+              Actively practising data structures and algorithms (NeetCode 150)
+              with Python implementations. Strengthening system design
+              fundamentals — caching strategies, REST API design, and database
+              optimisation — in preparation for technical interviews.
             </p>
           </div>
         </div>

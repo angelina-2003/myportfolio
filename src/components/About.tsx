@@ -6,11 +6,13 @@ const About = () => {
       <div className="about-me">
         <h3 className="title">About Me</h3>
         <p className="para">
-          Full Stack Developer with 4+ years of experience building scalable web
-          applications using React.js, Angular, Next.js, Node.js, and NestJS. Skilled
-          in microservices architecture, CMS development, and low-code platforms.
-          Passionate about creating high-performance, production-ready solutions
-          from concept to deployment.
+          Final-year Bachelor of Advanced Computing student at the University of
+          Sydney, majoring in Software Development. Experienced in full-stack
+          development using Python, Django, and React, with hands-on exposure to
+          machine learning fundamentals. I enjoy building real systems — from REST
+          APIs and database-backed platforms to AI-powered tools — and I'm actively
+          seeking a software engineering internship where I can contribute, grow, and
+          keep shipping.
         </p>
       </div>
     </div>
